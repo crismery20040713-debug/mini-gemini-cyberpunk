@@ -1,0 +1,6 @@
+{
+  "name": "Mini Gemini AI – Cyberpunk Master",
+  "description": "An interactive Cyberpunk-themed AI chat ecosystem with multi-model fallback, narrative voice system, technical analysis, and executive data visualization.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI Chat", "Code Analysis", "Data Visualization", "Text-to-Speech", "Speech-to-Text"]
+}
